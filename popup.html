@@ -1,0 +1,41 @@
+<html>
+    <head>
+        <title>click for popup button</title>
+        <style>
+        body {
+        display:flex;
+        justify-content:center;  
+        align-items:center;      
+        height:100vh;            
+        margin:0;
+    }
+            button{
+                background-color:white;
+                color:darkblue;
+                padding:10px 20px;
+                font-size:16px;
+                border:none;
+                border-radius:5px;
+                cursor:pointer;
+                display: inline-block;
+
+
+
+            }
+            button:hover{
+                background-color:blue;
+            }
+            
+        </style>
+    </head>
+    <body>
+        <button onclick="showpopup()">click here</button>
+
+        <script>
+            function showpopup(){
+                alert("the button has clicked");
+            }
+        </script>
+        
+    </body>
+</html>
